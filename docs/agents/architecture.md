@@ -34,5 +34,6 @@ must not be expressible.
 
 ## Privacy
 
-No upload, no account, no network call. Anything that changes this also changes what
-the tool's SEO copy promises.
+The print designer: no upload, no account, no network call. Anything that changes this
+also changes what that tool's SEO copy promises. The digital business card is the pack's
+only networked tool; see [cardpage.md](cardpage.md).
