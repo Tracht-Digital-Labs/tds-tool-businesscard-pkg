@@ -16,7 +16,7 @@ const stored = {
   imprint: "https://example.org/impressum",
 };
 
-const hrefs = (html: string) => [...html.matchAll(/href="([^"]*)"/g)].map((m) => m[1]);
+const hrefs = (html: string) => [...html.matchAll(/href="([^"]*)"/g)].map((m) => m[1] ?? "");
 
 describe("the card component renders only checked content", () => {
   it("builds every link from a checked value", () => {
