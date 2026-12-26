@@ -1,11 +1,16 @@
 # tds-tool-businesscard
 
-Visitenkarten-Designer für die TDS-Werkzeugplattform (`tds-tools`).
+Zwei Werkzeuge für die TDS-Werkzeugplattform (`tds-tools`).
 
-Eine Visitenkarte im Browser gestalten — Inhalt, Akzentfarbe, Fläche, Ecken,
+**Visitenkarten-Designer:** eine Visitenkarte im Browser gestalten — Inhalt, Akzentfarbe, Fläche, Ecken,
 Schatten und Aufteilung — mit Vorschau in Echtzeit und PNG-Download in
 Druckauflösung (85 × 55 mm, 300 dpi). Alles lokal: kein Upload, kein Konto,
 nichts verlässt die Seite.
+
+**Digitale Visitenkarte (Premium):** eine eigene Karten-Seite mit Kontakt,
+Links und Profilen unter `/karte/<adresse>`. Der Editor speichert über
+`tds-ext-tools-pkg` (`/tools/cards/*`); die Seite rendert die öffentliche Karte
+mit derselben Komponente (`src/cardpage/CardPage.tsx`).
 
 ## Installation
 
@@ -29,6 +34,10 @@ composeToolPacks([/* … */, businesscard]);
 | `src/card.ts` | Geometrie und der EINE Zeichner (kein DOM außer dem 2D-Kontext) |
 | `tools/CardDesigner.astro` | Hülle, die die Werkzeugseite einsetzt |
 | `islands/CardDesigner.tsx` | Regler, Vorschau-Canvas und Download |
+| `src/cardpage/model.ts` | Digitale Karte: Felder, Grenzen, Adressregel, sichere Links, vCard |
+| `src/cardpage/CardPage.tsx` | Die Karte selbst, für Editor-Vorschau und `/karte/<adresse>` |
+| `src/cardpage/api.ts` | Laden, Speichern, Löschen, Adressprüfung, Freischalten |
+| `tools/CardPageEditor.astro`, `islands/CardPageEditor.tsx` | Hülle und Editor |
 
 Die Vorschau **ist** der Export: beides ist derselbe Aufruf von `drawCard`, nur
 mit anderem Maßstab. Eine Abweichung zwischen dem, was jemand gesehen, und dem,

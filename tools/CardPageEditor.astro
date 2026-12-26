@@ -1,0 +1,16 @@
+---
+// Digitale Visitenkarte (premium) tool shell. The editor is the hydrated
+// island; the public card at /karte/<address> is rendered by the site with
+// the same `src/cardpage/CardPage.tsx`.
+import CardPageEditor from "../islands/CardPageEditor.tsx";
+
+interface Props {
+  lang?: "de" | "en";
+}
+
+const { lang = "de" } = Astro.props;
+---
+
+<div class="tool tool--cardpage">
+  <CardPageEditor client:load lang={lang} />
+</div>

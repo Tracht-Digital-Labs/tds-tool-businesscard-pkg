@@ -1,7 +1,7 @@
 {
   "name": "@tracht-digital-labs/tds-tool-businesscard",
-  "version": "0.1.8",
-  "description": "Business-card designer tool package for the TDS tools platform (tds-tools). Client-side card preview and 300 dpi PNG export.",
+  "version": "0.2.0-0",
+  "description": "Business-card tool package for the TDS tools platform (tds-tools): the print designer (client-side preview and 300 dpi PNG export) and the premium digital business card.",
   "license": "UNLICENSED",
   "private": false,
   "type": "module",
@@ -10,6 +10,8 @@
     "tools",
     "islands",
     "src/card.ts",
+    "src/cardpage",
+    "!src/cardpage/*.test.*",
     "README.md"
   ],
   "exports": {
@@ -19,7 +21,8 @@
       "require": "./dist/index.cjs"
     },
     "./tools/*": "./tools/*",
-    "./islands/*": "./islands/*"
+    "./islands/*": "./islands/*",
+    "./cardpage/*": "./src/cardpage/*"
   },
   "scripts": {
     "build": "tsup",
