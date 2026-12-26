@@ -22,7 +22,7 @@ type Lang = "de" | "en";
 
 const STRINGS = {
   de: {
-    loading: "Ihre Karte wird geladen …",
+    loading: "Karte wird geladen …",
     person: "Person",
     name: "Name",
     role: "Position",
@@ -62,7 +62,7 @@ const STRINGS = {
     saved: "Gespeichert.",
     open: "Karte öffnen",
     unlockTitle: "Speichern und veröffentlichen mit Premium",
-    unlockText: "Gestalten und ansehen können Sie die Karte frei. Eine eigene Adresse und die öffentliche Karte gehören zu Premium.",
+    unlockText: "Gestalten und Vorschau sind frei. Eigene Adresse und öffentliche Karte gehören zu Premium.",
     unlock: "Freischalten",
     redirecting: "Weiterleitung …",
     noTier: "Die Freischaltung ist gerade nicht erhältlich.",
@@ -71,9 +71,9 @@ const STRINGS = {
     confirmDelete: "Endgültig löschen",
     cancel: "Abbrechen",
     deleted: "Die Karte ist gelöscht, die Adresse wieder frei.",
-    failed: "Das hat nicht geklappt. Bitte versuchen Sie es noch einmal.",
+    failed: "Das hat nicht geklappt. Bitte noch einmal versuchen.",
     preview: "Vorschau",
-    placeholderName: "Ihr Name",
+    placeholderName: "Name",
     errors: {
       name: "Bitte einen Namen angeben.",
       phone: "Telefonnummern bitte nur mit Ziffern, Leerzeichen, +, /, ( ) und -.",
