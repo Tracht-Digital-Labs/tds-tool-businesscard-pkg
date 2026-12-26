@@ -299,7 +299,7 @@ export default function CardPageEditor({ lang = "de" as Lang }: { lang?: Lang })
           <legend className="eyebrow mb-1">{t.links}</legend>
           {text("website", "url")}
           {card.pages.map((page, i) => (
-            <div key={i} className="grid gap-2 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)_auto] sm:items-end">
+            <div key={i} className="space-y-2">
               <label className="block text-sm">
                 <span className="mb-1 block opacity-80">{t.pageLabel}</span>
                 <input className={field} value={page.label} maxLength={LIMITS.pageLabel} onChange={(e) => set("pages", card.pages.map((p, j) => (j === i ? { ...p, label: e.target.value } : p)))} />
@@ -323,7 +323,7 @@ export default function CardPageEditor({ lang = "de" as Lang }: { lang?: Lang })
         <fieldset className="space-y-3">
           <legend className="eyebrow mb-1">{t.profiles}</legend>
           {card.profiles.map((profile, i) => (
-            <div key={i} className="grid gap-2 sm:grid-cols-[minmax(0,0.8fr)_minmax(0,1.4fr)_auto] sm:items-end">
+            <div key={i} className="space-y-2">
               <label className="block text-sm">
                 <span className="mb-1 block opacity-80">{t.profileKind}</span>
                 <select className={field} value={profile.kind} onChange={(e) => set("profiles", card.profiles.map((p, j) => (j === i ? { ...p, kind: e.target.value as ProfileKind } : p)))}>
@@ -459,7 +459,7 @@ export default function CardPageEditor({ lang = "de" as Lang }: { lang?: Lang })
         )}
       </div>
 
-      <div className="space-y-3">
+      <div className="space-y-3 self-start lg:sticky lg:top-24">
         <p className="eyebrow">{t.preview}</p>
         <div className="cardpage-preview">
           <CardPage card={preview} lang={lang} nameAs="p" />
