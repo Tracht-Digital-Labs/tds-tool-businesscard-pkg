@@ -1,6 +1,6 @@
 {
   "name": "@tracht-digital-labs/tds-tool-businesscard",
-  "version": "0.2.0-0",
+  "version": "0.2.0",
   "description": "Business-card tool package for the TDS tools platform (tds-tools): the print designer (client-side preview and 300 dpi PNG export) and the premium digital business card.",
   "license": "UNLICENSED",
   "private": false,
