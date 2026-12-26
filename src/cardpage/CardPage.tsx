@@ -3,7 +3,7 @@ import { PROFILE_LABELS, hostOf, mailHref, normalize, telHref, whatsappHref, typ
 
 /**
  * The digital business card, one component for the editor's preview and the
- * public page at /karte/<address>. Presentation only: no hooks, no fetch, so
+ * public page at /karte/<address>. Presentation only: no hooks, no network, so
  * the site renders it on the server without shipping it as an island.
  *
  * The card is checked again here (`normalize`), whoever passes it in: every
